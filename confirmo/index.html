@@ -72,7 +72,7 @@
 
 /* v12 (his call 2026-12-05): a bit of lush from the live cxd page, the spartan look kept. The live page's colour and its
    soft glow at the top; the hero's second line in its purple gradient (edge-to-edge panels tried and removed, his call) */
-html:root{--bg:#f5f3fa;--glow:rgba(111,69,224,.05)}
+html:root{--bg:#ffffff;--glow:transparent}
 @media (prefers-color-scheme:dark){html:root:not([data-theme="light"]){--bg:#12101a;--glow:rgba(192,171,245,.07)}}
 html:root[data-theme="dark"]{--bg:#12101a;--glow:rgba(192,171,245,.07)}
 .cs{position:relative}
@@ -347,10 +347,10 @@ body,.cs h1,.cs h2,.cfp-t,.cfp-b,.cfp-sb,.cfp-tt,.cfp-tl,.cfb-side,.cfb-side *,.
 .cfp-stage,.cfb-stage{font-family:Inter,"Helvetica Neue",Helvetica,Arial,sans-serif}   /* the prototypes keep their own type */
 .cs figcaption,.cs figcaption *,.cf-growth .b span,.cf-growth p,.cf-key,.pi{font-family:'Geist Mono',ui-monospace,monospace}
 @supports (color:color-mix(in srgb,red,blue)){
-:root{--bg:color-mix(in srgb,#6030d8 3%,#ffffff);--panel:color-mix(in srgb,#6030d8 7%,#efeeeb);--rule:color-mix(in srgb,#6030d8 12%,#dfddd8)}
+:root{--bg:#ffffff;--panel:#f5f3fa;--rule:color-mix(in srgb,#6030d8 12%,#dfddd8)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:color-mix(in srgb,#6030d8 4%,#121211);--panel:color-mix(in srgb,#6030d8 8%,#1d1c1b);--rule:color-mix(in srgb,#6030d8 14%,#2c2b29)}}
 :root[data-theme="dark"]{--bg:color-mix(in srgb,#6030d8 4%,#121211);--panel:color-mix(in srgb,#6030d8 8%,#1d1c1b);--rule:color-mix(in srgb,#6030d8 14%,#2c2b29)}
-:root[data-theme="light"]{--bg:color-mix(in srgb,#6030d8 3%,#ffffff);--panel:color-mix(in srgb,#6030d8 7%,#efeeeb);--rule:color-mix(in srgb,#6030d8 12%,#dfddd8)}
+:root[data-theme="light"]{--bg:#ffffff;--panel:#f5f3fa;--rule:color-mix(in srgb,#6030d8 12%,#dfddd8)}
 }
 /* accent bar left of the section titles (his call 2026-12-07) */
 :root{--mk:#6030d8}
