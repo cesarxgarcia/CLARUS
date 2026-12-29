@@ -195,8 +195,8 @@ html:where(.cxg,.cxs){overflow-x:clip}
 /* the screen shadow on coded screens (box, so Safari keeps it) and pictures; :where() lets a case's own filter win */
 :where(.cxg) :where(.cs) :is(.cs-code,.cfb-phone,.cfp-phone){filter:none;box-shadow:var(--f-shadow)!important}
 :where(.cxg) :where(.cs) img.cs-shot{filter:var(--f-shadow-img)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]):where(.cxg) :where(.cs) :is(.cs-code,.cfb-phone,.cfp-phone){box-shadow:var(--f-shadow-dark)!important}:root:not([data-theme="light"]):where(.cxg) :where(.cs) img.cs-shot{filter:var(--f-shadow-img-dark)}}
-:root[data-theme="dark"]:where(.cxg) :where(.cs) :is(.cs-code,.cfb-phone,.cfp-phone){box-shadow:var(--f-shadow-dark)!important}:root[data-theme="dark"]:where(.cxg) :where(.cs) img.cs-shot{filter:var(--f-shadow-img-dark)}
+@media (prefers-color-scheme:dark){:where(:root:not([data-theme="light"]).cxg .cs) :is(.cs-code,.cfb-phone,.cfp-phone){box-shadow:var(--f-shadow-dark)!important}:root:not([data-theme="light"]):where(.cxg) :where(.cs) img.cs-shot{filter:var(--f-shadow-img-dark)}}
+:where(:root[data-theme="dark"].cxg .cs) :is(.cs-code,.cfb-phone,.cfp-phone){box-shadow:var(--f-shadow-dark)!important}:root[data-theme="dark"]:where(.cxg) :where(.cs) img.cs-shot{filter:var(--f-shadow-img-dark)}
 /* one gentle frost on every glass */
 :where(.cxg) :is(.cf-glass,.cfp .cfp-hl,.cfb-pl,.cf-cap a.cf-tag,.cfp-sb,.cf-pl-sb,.cfb-sb,.hx-tag,.web-prev,.pf-iter .st-pl){-webkit-backdrop-filter:var(--f-frost)!important;backdrop-filter:var(--f-frost)!important}
 
@@ -229,8 +229,8 @@ html:where(.cxg,.cxs){overflow-x:clip}
 /* the screen shadow on sprites with a corner, coded screens and pictures */
 :where(.clarus) :where(.cs) :is(.cs-sh,.cs-code){filter:none!important;box-shadow:var(--f-shadow)!important}
 :where(.clarus) :where(.cs) img.cs-shot{filter:var(--f-shadow-img)!important}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]):where(.clarus) :where(.cs) :is(.cs-sh,.cs-code){box-shadow:var(--f-shadow-dark)!important}:root:not([data-theme="light"]):where(.clarus) :where(.cs) img.cs-shot{filter:var(--f-shadow-img-dark)!important}}
-:root[data-theme="dark"]:where(.clarus) :where(.cs) :is(.cs-sh,.cs-code){box-shadow:var(--f-shadow-dark)!important}:root[data-theme="dark"]:where(.clarus) :where(.cs) img.cs-shot{filter:var(--f-shadow-img-dark)!important}
+@media (prefers-color-scheme:dark){:where(:root:not([data-theme="light"]).clarus .cs) :is(.cs-sh,.cs-code){box-shadow:var(--f-shadow-dark)!important}:root:not([data-theme="light"]):where(.clarus) :where(.cs) img.cs-shot{filter:var(--f-shadow-img-dark)!important}}
+:where(:root[data-theme="dark"].clarus .cs) :is(.cs-sh,.cs-code){box-shadow:var(--f-shadow-dark)!important}:root[data-theme="dark"]:where(.clarus) :where(.cs) img.cs-shot{filter:var(--f-shadow-img-dark)!important}
 
 /* ================= the top bar on case pages (cxg's live topnav; from 761px up it is the cxg home bar) ================= */
 :where(.csp,.clarus) .flag{--flagbg:rgba(247,244,253,.92);--flagink:#746f89;--ctl:rgba(88,54,168,.07);--ctlbd:rgba(88,54,168,.24);--ctlon:rgba(88,54,168,.13);--line:rgba(70,45,140,.16);--ink:#211e30;--mut:#746f89;--accent:#6f45e0;--paper:#fffdf8;--bg:#f5f3fa;--soft:#a19abf}
